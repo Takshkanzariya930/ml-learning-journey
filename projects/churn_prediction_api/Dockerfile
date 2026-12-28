@@ -12,4 +12,4 @@ EXPOSE 8501
 
 EXPOSE 8000
 
-CMD [ "./start.sh" ]
+CMD ["bash", "./start.sh"]
